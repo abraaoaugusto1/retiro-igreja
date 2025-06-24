@@ -3,10 +3,10 @@ import jsPDF from 'jspdf';
 import { RegistrationData } from '../types/registration';
 
 // Configuração do EmailJS - substitua pelos seus IDs
-const EMAILJS_SERVICE_ID = 'service_cus5k8r';
+const EMAILJS_SERVICE_ID = 'service_dzfeqva';
 const EMAILJS_TEMPLATE_ID_USER = 'template_usuario';
 const EMAILJS_TEMPLATE_ID_ADMIN = 'template_admin';
-const EMAILJS_PUBLIC_KEY = '1QCsAnZJiFn224pfY';
+const EMAILJS_PUBLIC_KEY = 'o2hxuIZ7KxO2ULUfG';
 
 // Inicializa o EmailJS
 emailjs.init(EMAILJS_PUBLIC_KEY);
