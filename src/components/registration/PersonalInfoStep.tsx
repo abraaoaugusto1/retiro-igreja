@@ -230,7 +230,7 @@ const PersonalInfoStep: React.FC<PersonalInfoStepProps> = ({ onNext }) => {
             <div>
               <p className="text-primary-800 font-medium mb-1">Idade Mínima</p>
               <p className="text-primary-700 text-sm">
-                Este retiro é destinado a jovens e adultos a partir de 12 anos. 
+                Este retiro é destinado a jovens e adolescentes a partir de 12 anos. 
                 Menores de idade devem estar acompanhados de um responsável ou ter autorização dos pais.
               </p>
             </div>

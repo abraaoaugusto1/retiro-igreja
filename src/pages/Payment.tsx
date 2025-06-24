@@ -226,8 +226,8 @@ const Payment: React.FC = () => {
                   <p className="text-primary-800 font-medium mb-2">Informações Importantes</p>
                   <ul className="text-primary-700 text-sm space-y-1">
                     <li>• O pagamento deve ser confirmado até 7 dias antes do retiro</li>
-                    <li>• Após o pagamento, você receberá um e-mail de confirmação</li>
-                    <li>• Em caso de dúvidas, entre em contato: (11) 99999-9999</li>
+                    <li>• Após o pagamento, você sera colocado no grupo do retiro</li>
+                    <li>• Em caso de dúvidas, entre em contato com os numeros do inicio</li>
                     <li>• A inscrição só será efetivada após a confirmação do pagamento</li>
                     <li>• Guarde o comprovante de pagamento para apresentar no retiro</li>
                   </ul>
