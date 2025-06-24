@@ -28,6 +28,7 @@ export interface RegistrationData {
   };
   registrationDate: string;
   paymentStatus: 'pending' | 'completed';
+  pixcode: string;
 }
 
 export interface FormData extends Omit<RegistrationData, 'id' | 'registrationDate' | 'paymentStatus'> {}

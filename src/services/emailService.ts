@@ -151,6 +151,7 @@ export const sendUserConfirmationEmail = async (registration: RegistrationData):
       whatsapp_ivanildes_number: '5561984624381',
       contact_ladyvania: '83 9383 - 2746/Ladyvania',
       whatsapp_ladyvania_number: '558393832746',
+      to_pix: registration.pixcode,
     };
 
     await emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID_USER, templateParams);
