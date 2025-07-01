@@ -28,7 +28,7 @@ export const formatCEP = (value: string): string => {
 };
 
 export const validateAge = (age: number): boolean => {
-  return age >= 12 && age <= 100;
+  return age >= 10 && age <= 100;
 };
 
 export const validatePhone = (phone: string): boolean => {

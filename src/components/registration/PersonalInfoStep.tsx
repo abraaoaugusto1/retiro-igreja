@@ -69,7 +69,7 @@ const PersonalInfoStep: React.FC<PersonalInfoStepProps> = ({ onNext }) => {
     if (!formData.age) {
       newErrors.age = 'Idade é obrigatória';
     } else if (isNaN(age) || !validateAge(age)) {
-      newErrors.age = 'Idade deve ser entre 12 e 100 anos';
+      newErrors.age = 'Idade deve ser entre 10 e 100 anos';
     }
 
     setErrors(newErrors);
